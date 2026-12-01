@@ -98,7 +98,7 @@ node scripts/dev-all.js . ../helpDesk-frontend
 ```
 
 O primeiro argumento é o backend; o segundo, o frontend. Sem argumentos, o script
-procura a pasta irmã `help360-frontend`, então informe o caminho caso tenha clonado
+procura a pasta irmã `helpDesk-frontend`, então informe o caminho caso tenha clonado
 com outro nome.
 
 ## Scripts disponíveis
